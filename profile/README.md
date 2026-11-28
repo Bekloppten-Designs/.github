@@ -34,7 +34,13 @@
 ---
 
 ## 🌐 Links
-Tote Hose Hose
+[xTool USB Opener](https://github.com/Amon0816/xTool-USB-Opener) 
+<br>
+[BeklopptenCraft](https://github.com/Lukas091128/Beklopptencraft)
+
+
+
+
 
 ## 🚀 Wir verbinden:
 
